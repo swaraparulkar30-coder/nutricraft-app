@@ -1,0 +1,39 @@
+{
+  "name": "SavedRecipe",
+  "type": "object",
+  "properties": {
+    "dish_name": {
+      "type": "string",
+      "description": "Name of the dish"
+    },
+    "original_recipe": {
+      "type": "object",
+      "description": "Original recipe data with ingredients, steps, nutrition"
+    },
+    "healthy_recipe": {
+      "type": "object",
+      "description": "Healthy version recipe data with ingredients, steps, nutrition"
+    },
+    "substitutions": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      },
+      "description": "List of ingredient substitutions made"
+    },
+    "alerts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Alerts about key ingredient changes"
+    },
+    "notes": {
+      "type": "string",
+      "description": "User notes about this recipe"
+    }
+  },
+  "required": [
+    "dish_name"
+  ]
+}
