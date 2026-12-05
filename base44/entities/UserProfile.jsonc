@@ -1,0 +1,63 @@
+{
+  "name": "UserProfile",
+  "type": "object",
+  "properties": {
+    "dietary_preferences": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Dietary preferences like vegetarian, vegan, keto, etc."
+    },
+    "allergies": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Food allergies like egg, nut, dairy, gluten, etc."
+    },
+    "medical_conditions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Medical conditions like diabetes, celiac, hypertension, etc."
+    },
+    "community": {
+      "type": "string",
+      "description": "Cultural or religious community for dietary rules (e.g., Jain, Halal, Kosher, Hindu, Buddhist, Sikh)"
+    },
+    "hydration_reminder_interval": {
+      "type": "number",
+      "description": "Hydration reminder interval in minutes",
+      "default": 60
+    },
+    "hydration_enabled": {
+      "type": "boolean",
+      "default": false
+    },
+    "medications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "time": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "string"
+          }
+        }
+      },
+      "description": "Medications with reminder times"
+    },
+    "medication_reminders_enabled": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": []
+}
