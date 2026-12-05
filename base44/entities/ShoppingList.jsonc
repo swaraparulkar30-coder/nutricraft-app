@@ -1,0 +1,13 @@
+{
+  "name": "ShoppingList",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Name of the shopping list"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}
