@@ -1,0 +1,27 @@
+{
+  "name": "ShoppingListItem",
+  "type": "object",
+  "properties": {
+    "shopping_list_id": {
+      "type": "string",
+      "description": "ID of the parent shopping list"
+    },
+    "ingredient": {
+      "type": "string",
+      "description": "Ingredient name with quantity"
+    },
+    "checked": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether the item has been checked off"
+    },
+    "source_recipe": {
+      "type": "string",
+      "description": "Name of the recipe this ingredient came from"
+    }
+  },
+  "required": [
+    "shopping_list_id",
+    "ingredient"
+  ]
+}
